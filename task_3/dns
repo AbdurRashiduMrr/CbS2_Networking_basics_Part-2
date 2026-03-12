@@ -1,0 +1,8 @@
+<<<<<<< HEAD
+Name: my.site
+Type: A (1) (Host Addres)
+Class: IN (0X0001)
+=======
+тип запроса: А
+клаcс запроса: IN
+>>>>>>> 1157e36 (DHCP)

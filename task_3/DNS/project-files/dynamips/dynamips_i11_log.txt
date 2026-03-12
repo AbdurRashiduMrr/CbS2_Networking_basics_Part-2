@@ -1,0 +1,37 @@
+Jun 17 18:55:56.730 HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+Jun 17 18:55:56.730 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 49201.
+Jun 17 18:55:56.737 HYPERVISOR: exec_cmd: hypervisor version 
+Jun 17 18:55:56.738 HYPERVISOR: exec_cmd: hypervisor working_dir /home/abdur-rashid/GNS3/projects/66d2bd19-f599-44b3-a2ff-0ea36ff65ee2/project-files/dynamips 
+Jun 17 18:55:56.738 GENERAL: working_dir=/home/abdur-rashid/GNS3/projects/66d2bd19-f599-44b3-a2ff-0ea36ff65ee2/project-files/dynamips
+Jun 17 18:55:56.738 HYPERVISOR: exec_cmd: hypervisor working_dir /home/abdur-rashid/GNS3/projects/66d2bd19-f599-44b3-a2ff-0ea36ff65ee2/project-files/dynamips/d85413b2-1fb0-4a7e-9a70-b0b58be9d271 
+Jun 17 18:55:56.738 GENERAL: working_dir=/home/abdur-rashid/GNS3/projects/66d2bd19-f599-44b3-a2ff-0ea36ff65ee2/project-files/dynamips/d85413b2-1fb0-4a7e-9a70-b0b58be9d271
+Jun 17 18:55:56.738 HYPERVISOR: exec_cmd: vm create R2 2 c3745 
+Jun 17 18:55:56.739 VM: VM R2 created.
+Jun 17 18:55:56.740 HYPERVISOR: exec_cmd: vm set_con_tcp_port R2 5003 
+Jun 17 18:55:56.743 HYPERVISOR: exec_cmd: c3745 get_mac_addr R2 
+Jun 17 18:55:56.743 HYPERVISOR: exec_cmd: vm set_ram R2 256 
+Jun 17 18:55:56.743 HYPERVISOR: exec_cmd: vm set_nvram R2 256 
+Jun 17 18:55:56.744 HYPERVISOR: exec_cmd: vm set_ios R2 /home/abdur-rashid/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Jun 17 18:55:56.744 HYPERVISOR: exec_cmd: vm set_disk0 R2 0 
+Jun 17 18:55:57.350 HYPERVISOR: exec_cmd: vm set_ios R2 /home/abdur-rashid/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Jun 17 18:56:02.180 HYPERVISOR: exec_cmd: nio create_udp udp-b18886b1-7c07-4da9-a3ab-685b312beecd 10010 127.0.0.1 10011 
+Jun 17 18:56:02.396 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 0 udp-b18886b1-7c07-4da9-a3ab-685b312beecd 
+Jun 17 18:56:02.396 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 17 18:56:08.730 HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+Jun 17 18:56:08.736 HYPERVISOR: exec_cmd: vm set_ghost_file R2 /home/abdur-rashid/GNS3/projects/66d2bd19-f599-44b3-a2ff-0ea36ff65ee2/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+Jun 17 18:56:08.741 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 17 18:56:08.748 HYPERVISOR: exec_cmd: vm set_config R2 configs/i2_startup-config.cfg 
+Jun 17 18:56:08.752 HYPERVISOR: exec_cmd: vm start R2 
+Jun 17 19:00:51.554 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 17 19:00:51.561 HYPERVISOR: exec_cmd: vm slot_disable_nio R2 0 0 
+Jun 17 19:00:51.582 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding R2 0 0 
+Jun 17 19:00:51.600 HYPERVISOR: exec_cmd: nio delete udp-b18886b1-7c07-4da9-a3ab-685b312beecd 
+Jun 17 19:00:52.115 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 17 19:00:52.126 HYPERVISOR: exec_cmd: vm stop R2 
+Jun 17 19:00:52.397 VM: VM R2 shutdown.
+Jun 17 19:00:52.400 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 17 19:00:52.408 HYPERVISOR: exec_cmd: vm delete R2 
+Jun 17 19:00:52.408 VM: VM R2 destroyed.
+Jun 17 19:00:52.409 HYPERVISOR: exec_cmd: hypervisor stop 
+Jun 17 19:00:52.556 HYPERVISOR: Stopped.
+Jun 17 19:00:52.556 GENERAL: reset done.

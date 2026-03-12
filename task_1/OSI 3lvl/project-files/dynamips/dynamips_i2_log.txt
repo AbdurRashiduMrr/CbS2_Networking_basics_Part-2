@@ -1,0 +1,27 @@
+Jun 17 10:37:08.721 HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+Jun 17 10:37:08.721 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 57517.
+Jun 17 10:37:08.731 HYPERVISOR: exec_cmd: hypervisor version 
+Jun 17 10:37:08.731 HYPERVISOR: exec_cmd: hypervisor working_dir /home/abdur-rashid/GNS3/projects/20ebc522-7cf3-48f4-a0c5-4a24481feb28/project-files/dynamips 
+Jun 17 10:37:08.731 GENERAL: working_dir=/home/abdur-rashid/GNS3/projects/20ebc522-7cf3-48f4-a0c5-4a24481feb28/project-files/dynamips
+Jun 17 10:37:08.731 HYPERVISOR: exec_cmd: hypervisor working_dir /home/abdur-rashid/GNS3/projects/20ebc522-7cf3-48f4-a0c5-4a24481feb28/project-files/dynamips/000885c4-9307-418b-ba00-61ee3624b286 
+Jun 17 10:37:08.731 GENERAL: working_dir=/home/abdur-rashid/GNS3/projects/20ebc522-7cf3-48f4-a0c5-4a24481feb28/project-files/dynamips/000885c4-9307-418b-ba00-61ee3624b286
+Jun 17 10:37:08.731 HYPERVISOR: exec_cmd: vm create R2 2 c3745 
+Jun 17 10:37:08.732 VM: VM R2 created.
+Jun 17 10:37:08.733 HYPERVISOR: exec_cmd: vm set_con_tcp_port R2 5001 
+Jun 17 10:37:08.733 HYPERVISOR: exec_cmd: c3745 get_mac_addr R2 
+Jun 17 10:37:08.733 HYPERVISOR: exec_cmd: vm set_ram R2 256 
+Jun 17 10:37:08.733 HYPERVISOR: exec_cmd: vm set_nvram R2 256 
+Jun 17 10:37:08.733 HYPERVISOR: exec_cmd: vm set_ios R2 /home/abdur-rashid/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Jun 17 10:37:08.734 HYPERVISOR: exec_cmd: vm set_disk0 R2 0 
+Jun 17 10:37:08.734 HYPERVISOR: exec_cmd: c3745 set_mac_addr R2 c402.0c84.0000 
+Jun 17 10:37:09.028 HYPERVISOR: exec_cmd: nio create_udp udp-4e1847fc-0180-4083-bf03-900ab37f453b 10004 127.0.0.1 10005 
+Jun 17 10:37:09.243 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 0 udp-4e1847fc-0180-4083-bf03-900ab37f453b 
+Jun 17 10:37:09.244 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 17 10:37:09.254 HYPERVISOR: exec_cmd: nio create_udp udp-b7459710-254f-44f9-ba77-739342ed8d7a 10008 127.0.0.1 10009 
+Jun 17 10:37:09.255 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 1 udp-b7459710-254f-44f9-ba77-739342ed8d7a 
+Jun 17 10:37:09.255 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 17 10:37:16.183 HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+Jun 17 10:37:16.183 HYPERVISOR: exec_cmd: vm set_ghost_file R2 /home/abdur-rashid/GNS3/projects/20ebc522-7cf3-48f4-a0c5-4a24481feb28/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+Jun 17 10:37:16.184 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 17 10:37:16.185 HYPERVISOR: exec_cmd: vm set_config R2 configs/i2_startup-config.cfg 
+Jun 17 10:37:16.186 HYPERVISOR: exec_cmd: vm start R2 

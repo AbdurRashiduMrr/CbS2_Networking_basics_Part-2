@@ -1,0 +1,31 @@
+Jun 09 19:18:59.613 HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+Jun 09 19:18:59.613 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 51335.
+Jun 09 19:18:59.622 HYPERVISOR: exec_cmd: hypervisor version 
+Jun 09 19:18:59.622 HYPERVISOR: exec_cmd: hypervisor working_dir /home/abdur-rashid/GNS3/projects/20ebc522-7cf3-48f4-a0c5-4a24481feb28/project-files/dynamips 
+Jun 09 19:18:59.622 GENERAL: working_dir=/home/abdur-rashid/GNS3/projects/20ebc522-7cf3-48f4-a0c5-4a24481feb28/project-files/dynamips
+Jun 09 19:18:59.622 HYPERVISOR: exec_cmd: hypervisor working_dir /home/abdur-rashid/GNS3/projects/20ebc522-7cf3-48f4-a0c5-4a24481feb28/project-files/dynamips/410ec636-6d82-474a-a1b8-1e300083da26 
+Jun 09 19:18:59.622 GENERAL: working_dir=/home/abdur-rashid/GNS3/projects/20ebc522-7cf3-48f4-a0c5-4a24481feb28/project-files/dynamips/410ec636-6d82-474a-a1b8-1e300083da26
+Jun 09 19:18:59.623 HYPERVISOR: exec_cmd: vm create R3 3 c3745 
+Jun 09 19:18:59.623 VM: VM R3 created.
+Jun 09 19:18:59.623 HYPERVISOR: exec_cmd: vm set_con_tcp_port R3 5002 
+Jun 09 19:18:59.623 HYPERVISOR: exec_cmd: c3745 get_mac_addr R3 
+Jun 09 19:18:59.623 HYPERVISOR: exec_cmd: vm set_ram R3 256 
+Jun 09 19:18:59.623 HYPERVISOR: exec_cmd: vm set_nvram R3 256 
+Jun 09 19:18:59.623 HYPERVISOR: exec_cmd: vm set_ios R3 /home/abdur-rashid/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Jun 09 19:18:59.623 HYPERVISOR: exec_cmd: vm set_disk0 R3 0 
+Jun 09 19:18:59.751 HYPERVISOR: exec_cmd: vm set_ios R3 /home/abdur-rashid/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Jun 09 19:19:06.431 HYPERVISOR: exec_cmd: vm set_ios R3 /home/abdur-rashid/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Jun 09 19:19:16.606 HYPERVISOR: exec_cmd: nio create_udp udp-2c1ca049-28d6-4318-a04a-82b74ca120a4 10010 127.0.0.1 10011 
+Jun 09 19:19:16.813 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R3 0 1 udp-2c1ca049-28d6-4318-a04a-82b74ca120a4 
+Jun 09 19:19:16.813 HYPERVISOR: exec_cmd: vm get_status R3 
+Jun 09 19:23:18.585 HYPERVISOR: exec_cmd: vm set_ghost_status R3 2 
+Jun 09 19:23:18.587 HYPERVISOR: exec_cmd: vm set_ghost_file R3 /home/abdur-rashid/GNS3/projects/20ebc522-7cf3-48f4-a0c5-4a24481feb28/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+Jun 09 19:23:18.588 HYPERVISOR: exec_cmd: vm get_status R3 
+Jun 09 19:23:18.588 HYPERVISOR: exec_cmd: vm set_config R3 configs/i3_startup-config.cfg 
+Jun 09 19:23:18.588 HYPERVISOR: exec_cmd: vm start R3 
+Jun 09 19:27:18.825 HYPERVISOR: exec_cmd: vm extract_config R3 
+Jun 09 19:27:18.829 HYPERVISOR: exec_cmd: vm extract_config R3 
+Jun 09 19:45:18.992 HYPERVISOR: exec_cmd: vm extract_config R3 
+Jun 09 19:45:18.997 HYPERVISOR: exec_cmd: vm extract_config R3 
+Jun 09 19:47:19.005 HYPERVISOR: exec_cmd: vm extract_config R3 
+Jun 09 19:47:19.008 HYPERVISOR: exec_cmd: vm extract_config R3 
